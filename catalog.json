@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "hash": "3912041b223975026d13daf9ebf799ea19761ad81221c2d29a85dd12e4917d39",
+  "hash": "6b7f6a8ec4e15953cc1d6e008e15be738de193099353d39f03e152d2fab28525",
   "baseProviders": {
     "anthropic-compatible": {
       "id": "anthropic-compatible",
@@ -41324,6 +41324,63 @@
       "recommendedTokenizer": "tik",
       "profileStatus": "current"
     },
+    "openrouter:glm-54": {
+      "id": "openrouter:glm-54",
+      "version": 1,
+      "updatedAt": 1796256365294,
+      "displayName": "GLM 5.4",
+      "displayNameI18n": {
+        "ko": "GLM 5.4"
+      },
+      "providerBaseId": "openrouter",
+      "description": "GLM 5.4 via OpenRouter (z-ai/glm-5.4).",
+      "descriptionI18n": {
+        "ko": "GLM 5.4 (OpenRouter, z-ai/glm-5.4)."
+      },
+      "tags": [
+        "openrouter",
+        "glm"
+      ],
+      "sortOrder": 558,
+      "modelId": "z-ai/glm-5.4",
+      "endpoint": {
+        "kind": "static",
+        "url": "https://openrouter.ai/api/v1/chat/completions"
+      },
+      "auth": {
+        "kind": "bearer",
+        "fields": [
+          "apiKey"
+        ]
+      },
+      "defaults": {},
+      "schema": [],
+      "uiSchema": {
+        "groups": [],
+        "fields": []
+      },
+      "capabilities": [
+        "streaming",
+        "reasoning",
+        "tools",
+        "json",
+        "vision"
+      ],
+      "sourceUrls": [
+        "https://openrouter.ai/api/v1/models",
+        "https://openrouter.ai/docs"
+      ],
+      "limits": {
+        "known": true,
+        "contextWindowTokens": 1048576,
+        "sourceUrls": [
+          "https://openrouter.ai/api/v1/models"
+        ],
+        "maxOutputTokens": 943718
+      },
+      "recommendedTokenizer": "tik",
+      "profileStatus": "current"
+    },
     "openrouter:gpt-5-mini": {
       "id": "openrouter:gpt-5-mini",
       "version": 2,
@@ -45498,6 +45555,63 @@
       "recommendedTokenizer": "tik",
       "profileStatus": "current"
     },
+    "vercel:glm-54": {
+      "id": "vercel:glm-54",
+      "version": 1,
+      "updatedAt": 1796256365294,
+      "displayName": "GLM 5.4",
+      "displayNameI18n": {
+        "ko": "GLM 5.4"
+      },
+      "providerBaseId": "vercel",
+      "description": "GLM 5.4 via Vercel AI Gateway (zai/glm-5.4).",
+      "descriptionI18n": {
+        "ko": "GLM 5.4 (Vercel AI Gateway, zai/glm-5.4)."
+      },
+      "tags": [
+        "vercel",
+        "glm"
+      ],
+      "sortOrder": 599,
+      "modelId": "zai/glm-5.4",
+      "endpoint": {
+        "kind": "static",
+        "url": "https://ai-gateway.vercel.sh/v1/chat/completions"
+      },
+      "auth": {
+        "kind": "bearer",
+        "fields": [
+          "apiKey"
+        ]
+      },
+      "defaults": {},
+      "schema": [],
+      "uiSchema": {
+        "groups": [],
+        "fields": []
+      },
+      "capabilities": [
+        "streaming",
+        "reasoning",
+        "tools",
+        "json",
+        "vision"
+      ],
+      "sourceUrls": [
+        "https://ai-gateway.vercel.sh/v1/models",
+        "https://vercel.com/docs/ai-gateway"
+      ],
+      "limits": {
+        "known": true,
+        "contextWindowTokens": 1048576,
+        "sourceUrls": [
+          "https://ai-gateway.vercel.sh/v1/models"
+        ],
+        "maxOutputTokens": 262144
+      },
+      "recommendedTokenizer": "tik",
+      "profileStatus": "current"
+    },
     "vercel:gpt-5-mini": {
       "id": "vercel:gpt-5-mini",
       "version": 1,
@@ -49494,6 +49608,7 @@
     "openrouter:glm-51": "ea2059292affa92758f12811fb8243250c0ee577887a50d0c9b5dbd8c8e355cf",
     "openrouter:glm-52": "806581f71e1369e77e9bc7f5e7e3b85aa6c732a6b4bf35a9e646b38c5a343943",
     "openrouter:glm-53": "e6e7d625d1858fee14a021320cbdfd32a6e32215f967fbefbe77b8469b766efd",
+    "openrouter:glm-54": "a5676f0ae64133124d3f9d04e8eba671935bab5eefafa83f25895c48717ddfba",
     "openrouter:gpt-5-mini": "9415993d2761c02e2e880ea2f670d36e0067e70e2e2747af19523d0c245db3f8",
     "openrouter:gpt-5-nano": "275ffec6d740b1dea442f96be12d583a951db2c8e3ae46c6d2a54228400690a1",
     "openrouter:gpt-5": "c6c0986c7b790b0cc8c256000dd6349e3f957514f237791286d6c4ab9614e14a",
@@ -49565,6 +49680,7 @@
     "vercel:glm-51": "5f8e7ffd9c42778b7d2b634ca26d8b390d583f0a01173c302319a1ca86be9859",
     "vercel:glm-52": "7674eb94c8d00fb8db0df5462443387e858f7070810318c4b576b3802c5491c4",
     "vercel:glm-53": "bb7f67df2a10a91a245b154f73ffff93e19b3c35ec9323586963f5a7c5b4f50d",
+    "vercel:glm-54": "c7bfbe372fea57f00a45c0bbda81ab29753d26f8b1bf877569b492f5ec3b6263",
     "vercel:gpt-5-mini": "e8c014841c4fe99465be2fe57916623116d1503c04ed2ab29908551ab4d462ac",
     "vercel:gpt-5-nano": "4528010ff95c651ebcef774267a42ab3e9bee0eba71975b81641bd99d329b60f",
     "vercel:gpt-5": "6c03f29ed89e78a75cd64b3f0afab0a6db14ca3993fbeed2ef52af9140821e14",

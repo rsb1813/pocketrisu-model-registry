@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "hash": "3912041b223975026d13daf9ebf799ea19761ad81221c2d29a85dd12e4917d39",
+  "hash": "6b7f6a8ec4e15953cc1d6e008e15be738de193099353d39f03e152d2fab28525",
   "baseProviders": [
     {
       "id": "anthropic-compatible",
@@ -1335,6 +1335,11 @@
       "hash": "e6e7d625d1858fee14a021320cbdfd32a6e32215f967fbefbe77b8469b766efd"
     },
     {
+      "id": "openrouter:glm-54",
+      "url": "profiles/openrouter/glm-54.json",
+      "hash": "a5676f0ae64133124d3f9d04e8eba671935bab5eefafa83f25895c48717ddfba"
+    },
+    {
       "id": "openrouter:gpt-5-mini",
       "url": "profiles/openrouter/gpt-5-mini.json",
       "hash": "9415993d2761c02e2e880ea2f670d36e0067e70e2e2747af19523d0c245db3f8"
@@ -1688,6 +1693,11 @@
       "id": "vercel:glm-53",
       "url": "profiles/vercel/glm-53.json",
       "hash": "bb7f67df2a10a91a245b154f73ffff93e19b3c35ec9323586963f5a7c5b4f50d"
+    },
+    {
+      "id": "vercel:glm-54",
+      "url": "profiles/vercel/glm-54.json",
+      "hash": "c7bfbe372fea57f00a45c0bbda81ab29753d26f8b1bf877569b492f5ec3b6263"
     },
     {
       "id": "vercel:gpt-5-mini",

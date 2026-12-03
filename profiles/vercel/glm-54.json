@@ -1,0 +1,57 @@
+{
+  "id": "vercel:glm-54",
+  "version": 1,
+  "updatedAt": 1796256365294,
+  "displayName": "GLM 5.4",
+  "displayNameI18n": {
+    "ko": "GLM 5.4"
+  },
+  "providerBaseId": "vercel",
+  "description": "GLM 5.4 via Vercel AI Gateway (zai/glm-5.4).",
+  "descriptionI18n": {
+    "ko": "GLM 5.4 (Vercel AI Gateway, zai/glm-5.4)."
+  },
+  "tags": [
+    "vercel",
+    "glm"
+  ],
+  "sortOrder": 599,
+  "modelId": "zai/glm-5.4",
+  "endpoint": {
+    "kind": "static",
+    "url": "https://ai-gateway.vercel.sh/v1/chat/completions"
+  },
+  "auth": {
+    "kind": "bearer",
+    "fields": [
+      "apiKey"
+    ]
+  },
+  "defaults": {},
+  "schema": [],
+  "uiSchema": {
+    "groups": [],
+    "fields": []
+  },
+  "capabilities": [
+    "streaming",
+    "reasoning",
+    "tools",
+    "json",
+    "vision"
+  ],
+  "sourceUrls": [
+    "https://ai-gateway.vercel.sh/v1/models",
+    "https://vercel.com/docs/ai-gateway"
+  ],
+  "limits": {
+    "known": true,
+    "contextWindowTokens": 1048576,
+    "sourceUrls": [
+      "https://ai-gateway.vercel.sh/v1/models"
+    ],
+    "maxOutputTokens": 262144
+  },
+  "recommendedTokenizer": "tik",
+  "profileStatus": "current"
+}
