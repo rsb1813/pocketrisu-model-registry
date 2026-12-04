@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "hash": "6b7f6a8ec4e15953cc1d6e008e15be738de193099353d39f03e152d2fab28525",
+  "hash": "6489bcffc33c789704a559e70012163028f76867f3ddce13d3f9a632d64766e8",
   "baseProviders": {
     "anthropic-compatible": {
       "id": "anthropic-compatible",
@@ -42891,6 +42891,63 @@
       "recommendedTokenizer": "tik",
       "profileStatus": "current"
     },
+    "openrouter:minimax-m4": {
+      "id": "openrouter:minimax-m4",
+      "version": 1,
+      "updatedAt": 1796342758261,
+      "displayName": "MiniMax M4",
+      "displayNameI18n": {
+        "ko": "MiniMax M4"
+      },
+      "providerBaseId": "openrouter",
+      "description": "MiniMax M4 via OpenRouter (minimax/minimax-m4).",
+      "descriptionI18n": {
+        "ko": "MiniMax M4 (OpenRouter, minimax/minimax-m4)."
+      },
+      "tags": [
+        "openrouter",
+        "minimax"
+      ],
+      "sortOrder": 560,
+      "modelId": "minimax/minimax-m4",
+      "endpoint": {
+        "kind": "static",
+        "url": "https://openrouter.ai/api/v1/chat/completions"
+      },
+      "auth": {
+        "kind": "bearer",
+        "fields": [
+          "apiKey"
+        ]
+      },
+      "defaults": {},
+      "schema": [],
+      "uiSchema": {
+        "groups": [],
+        "fields": []
+      },
+      "capabilities": [
+        "streaming",
+        "reasoning",
+        "vision",
+        "tools",
+        "json"
+      ],
+      "sourceUrls": [
+        "https://openrouter.ai/api/v1/models",
+        "https://openrouter.ai/docs"
+      ],
+      "limits": {
+        "known": true,
+        "contextWindowTokens": 1000000,
+        "sourceUrls": [
+          "https://openrouter.ai/api/v1/models"
+        ],
+        "maxOutputTokens": 524288
+      },
+      "recommendedTokenizer": "tik",
+      "profileStatus": "current"
+    },
     "openrouter:openai-compatible": {
       "id": "openrouter:openai-compatible",
       "version": 1,
@@ -47271,6 +47328,63 @@
       "recommendedTokenizer": "tik",
       "profileStatus": "current"
     },
+    "vercel:minimax-m4": {
+      "id": "vercel:minimax-m4",
+      "version": 1,
+      "updatedAt": 1796342758261,
+      "displayName": "MiniMax M4",
+      "displayNameI18n": {
+        "ko": "MiniMax M4"
+      },
+      "providerBaseId": "vercel",
+      "description": "MiniMax M4 via Vercel AI Gateway (minimax/minimax-m4).",
+      "descriptionI18n": {
+        "ko": "MiniMax M4 (Vercel AI Gateway, minimax/minimax-m4)."
+      },
+      "tags": [
+        "vercel",
+        "minimax"
+      ],
+      "sortOrder": 600,
+      "modelId": "minimax/minimax-m4",
+      "endpoint": {
+        "kind": "static",
+        "url": "https://ai-gateway.vercel.sh/v1/chat/completions"
+      },
+      "auth": {
+        "kind": "bearer",
+        "fields": [
+          "apiKey"
+        ]
+      },
+      "defaults": {},
+      "schema": [],
+      "uiSchema": {
+        "groups": [],
+        "fields": []
+      },
+      "capabilities": [
+        "streaming",
+        "reasoning",
+        "vision",
+        "tools",
+        "json"
+      ],
+      "sourceUrls": [
+        "https://ai-gateway.vercel.sh/v1/models",
+        "https://vercel.com/docs/ai-gateway"
+      ],
+      "limits": {
+        "known": true,
+        "contextWindowTokens": 1000000,
+        "sourceUrls": [
+          "https://ai-gateway.vercel.sh/v1/models"
+        ],
+        "maxOutputTokens": 262144
+      },
+      "recommendedTokenizer": "tik",
+      "profileStatus": "current"
+    },
     "vercel:openai-compatible": {
       "id": "vercel:openai-compatible",
       "version": 1,
@@ -49635,6 +49749,7 @@
     "openrouter:kimi-k31-pro": "a8d6631b105957b4c9bf31ea4c70be3d9bdf87db2c6dd0a2a508a9a27b2d4fd4",
     "openrouter:minimax-m3": "931328b2e02ea4683ad542df533d6707b37d66c3b620cd72bdaf50eb96d970fb",
     "openrouter:minimax-m31-flash": "8c47a0d4b698f03adc2b1963b63425c6eb68b9ee7f8e7deeb664de7b74ac7818",
+    "openrouter:minimax-m4": "dd6de1e5beea45e7e93ef2ed52ed77a513b54e01f51ec26dc11ed72b9612a427",
     "openrouter:openai-compatible": "3c99e08637648252f92143d8ce8477e481ba29ad7ecee9f0bc48a9ce55375363",
     "openrouter:qwen37-max": "048b06fc5e04284cdc609bf88f8a60d276e86d1b8a87e203e0c691642350722b",
     "openrouter:qwen37-plus": "57eea1363a8dc2a249a237d18f74bd69ff32d46b886203431fc4b74abfcba7d5",
@@ -49708,6 +49823,7 @@
     "vercel:kimi-k31-pro": "608cc12e5d948503d585631a1951adf7537615adce143dcbee4134ffd0e60cd0",
     "vercel:minimax-m3": "44a2731faf35a94ddec6ad856b3b1077d2937915b5479e3737ca8e9e35f6b5b3",
     "vercel:minimax-m31-flash": "e372e5b12b06c89d17be5a976b0ba2a08c190b2ea832e3b39a4bdf56247073db",
+    "vercel:minimax-m4": "5a095a09421addb41cdb1ccb8a084120d79c03a04f19380fc63af400236b9856",
     "vercel:openai-compatible": "9d3840cf7aae4127b8d49602c70c664661ebc7343fa17492671c001b77a985cd",
     "vercel:qwen37-max": "7cb5bae51a325a77ff45b6ad817fed17f2dca8d9163472770d642db9c3c16879",
     "vercel:qwen37-plus": "84492c6ac4dcb865a3902eaa0a2eb0ca622859590a3d30dbe3fd796cdc425ea6",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "hash": "6b7f6a8ec4e15953cc1d6e008e15be738de193099353d39f03e152d2fab28525",
+  "hash": "6489bcffc33c789704a559e70012163028f76867f3ddce13d3f9a632d64766e8",
   "baseProviders": [
     {
       "id": "anthropic-compatible",
@@ -1470,6 +1470,11 @@
       "hash": "8c47a0d4b698f03adc2b1963b63425c6eb68b9ee7f8e7deeb664de7b74ac7818"
     },
     {
+      "id": "openrouter:minimax-m4",
+      "url": "profiles/openrouter/minimax-m4.json",
+      "hash": "dd6de1e5beea45e7e93ef2ed52ed77a513b54e01f51ec26dc11ed72b9612a427"
+    },
+    {
       "id": "openrouter:openai-compatible",
       "url": "profiles/openrouter/openai-compatible.json",
       "hash": "3c99e08637648252f92143d8ce8477e481ba29ad7ecee9f0bc48a9ce55375363"
@@ -1833,6 +1838,11 @@
       "id": "vercel:minimax-m31-flash",
       "url": "profiles/vercel/minimax-m31-flash.json",
       "hash": "e372e5b12b06c89d17be5a976b0ba2a08c190b2ea832e3b39a4bdf56247073db"
+    },
+    {
+      "id": "vercel:minimax-m4",
+      "url": "profiles/vercel/minimax-m4.json",
+      "hash": "5a095a09421addb41cdb1ccb8a084120d79c03a04f19380fc63af400236b9856"
     },
     {
       "id": "vercel:openai-compatible",

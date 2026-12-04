@@ -1,0 +1,57 @@
+{
+  "id": "openrouter:minimax-m4",
+  "version": 1,
+  "updatedAt": 1796342758261,
+  "displayName": "MiniMax M4",
+  "displayNameI18n": {
+    "ko": "MiniMax M4"
+  },
+  "providerBaseId": "openrouter",
+  "description": "MiniMax M4 via OpenRouter (minimax/minimax-m4).",
+  "descriptionI18n": {
+    "ko": "MiniMax M4 (OpenRouter, minimax/minimax-m4)."
+  },
+  "tags": [
+    "openrouter",
+    "minimax"
+  ],
+  "sortOrder": 560,
+  "modelId": "minimax/minimax-m4",
+  "endpoint": {
+    "kind": "static",
+    "url": "https://openrouter.ai/api/v1/chat/completions"
+  },
+  "auth": {
+    "kind": "bearer",
+    "fields": [
+      "apiKey"
+    ]
+  },
+  "defaults": {},
+  "schema": [],
+  "uiSchema": {
+    "groups": [],
+    "fields": []
+  },
+  "capabilities": [
+    "streaming",
+    "reasoning",
+    "vision",
+    "tools",
+    "json"
+  ],
+  "sourceUrls": [
+    "https://openrouter.ai/api/v1/models",
+    "https://openrouter.ai/docs"
+  ],
+  "limits": {
+    "known": true,
+    "contextWindowTokens": 1000000,
+    "sourceUrls": [
+      "https://openrouter.ai/api/v1/models"
+    ],
+    "maxOutputTokens": 524288
+  },
+  "recommendedTokenizer": "tik",
+  "profileStatus": "current"
+}
