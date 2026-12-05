@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "hash": "6489bcffc33c789704a559e70012163028f76867f3ddce13d3f9a632d64766e8",
+  "hash": "14ff00144ab602784fc6430c3e0cc00d1311b93342a1a78f03c6f8e11af66e35",
   "baseProviders": {
     "anthropic-compatible": {
       "id": "anthropic-compatible",
@@ -43221,6 +43221,63 @@
       "recommendedTokenizer": "tik",
       "profileStatus": "current"
     },
+    "openrouter:qwen4-35b-a3b": {
+      "id": "openrouter:qwen4-35b-a3b",
+      "version": 1,
+      "updatedAt": 1796437865730,
+      "displayName": "Qwen4 35B A3B",
+      "displayNameI18n": {
+        "ko": "Qwen4 35B A3B"
+      },
+      "providerBaseId": "openrouter",
+      "description": "Qwen4 35B A3B via OpenRouter (qwen/qwen4-35b-a3b).",
+      "descriptionI18n": {
+        "ko": "Qwen4 35B A3B (OpenRouter, qwen/qwen4-35b-a3b)."
+      },
+      "tags": [
+        "openrouter",
+        "qwen"
+      ],
+      "sortOrder": 561,
+      "modelId": "qwen/qwen4-35b-a3b",
+      "endpoint": {
+        "kind": "static",
+        "url": "https://openrouter.ai/api/v1/chat/completions"
+      },
+      "auth": {
+        "kind": "bearer",
+        "fields": [
+          "apiKey"
+        ]
+      },
+      "defaults": {},
+      "schema": [],
+      "uiSchema": {
+        "groups": [],
+        "fields": []
+      },
+      "capabilities": [
+        "streaming",
+        "reasoning",
+        "vision",
+        "tools",
+        "json"
+      ],
+      "sourceUrls": [
+        "https://openrouter.ai/api/v1/models",
+        "https://openrouter.ai/docs"
+      ],
+      "limits": {
+        "known": true,
+        "contextWindowTokens": 1048576,
+        "sourceUrls": [
+          "https://openrouter.ai/api/v1/models"
+        ],
+        "maxOutputTokens": 65536
+      },
+      "recommendedTokenizer": "tik",
+      "profileStatus": "current"
+    },
     "openrouter:qwen4-max": {
       "id": "openrouter:qwen4-max",
       "version": 1,
@@ -47657,6 +47714,63 @@
       "recommendedTokenizer": "tik",
       "profileStatus": "current"
     },
+    "vercel:qwen4-35b-a3b": {
+      "id": "vercel:qwen4-35b-a3b",
+      "version": 1,
+      "updatedAt": 1796437865730,
+      "displayName": "Qwen4 35B A3B",
+      "displayNameI18n": {
+        "ko": "Qwen4 35B A3B"
+      },
+      "providerBaseId": "vercel",
+      "description": "Qwen4 35B A3B via Vercel AI Gateway (alibaba/qwen4-35b-a3b).",
+      "descriptionI18n": {
+        "ko": "Qwen4 35B A3B (Vercel AI Gateway, alibaba/qwen4-35b-a3b)."
+      },
+      "tags": [
+        "vercel",
+        "qwen"
+      ],
+      "sortOrder": 601,
+      "modelId": "alibaba/qwen4-35b-a3b",
+      "endpoint": {
+        "kind": "static",
+        "url": "https://ai-gateway.vercel.sh/v1/chat/completions"
+      },
+      "auth": {
+        "kind": "bearer",
+        "fields": [
+          "apiKey"
+        ]
+      },
+      "defaults": {},
+      "schema": [],
+      "uiSchema": {
+        "groups": [],
+        "fields": []
+      },
+      "capabilities": [
+        "streaming",
+        "reasoning",
+        "vision",
+        "tools",
+        "json"
+      ],
+      "sourceUrls": [
+        "https://ai-gateway.vercel.sh/v1/models",
+        "https://vercel.com/docs/ai-gateway"
+      ],
+      "limits": {
+        "known": true,
+        "contextWindowTokens": 1000000,
+        "sourceUrls": [
+          "https://ai-gateway.vercel.sh/v1/models"
+        ],
+        "maxOutputTokens": 262144
+      },
+      "recommendedTokenizer": "tik",
+      "profileStatus": "current"
+    },
     "vercel:qwen4-max": {
       "id": "vercel:qwen4-max",
       "version": 1,
@@ -49755,6 +49869,7 @@
     "openrouter:qwen37-plus": "57eea1363a8dc2a249a237d18f74bd69ff32d46b886203431fc4b74abfcba7d5",
     "openrouter:qwen38-flash": "9067bdb7fbcdc9edcb9d7b56d9511dc0ada7fa664b82c2740148e80da528de11",
     "openrouter:qwen38-max": "0671e432c1c554fe46f9d3306400545b0be5b18a49a4341aeb8156c9e7587b57",
+    "openrouter:qwen4-35b-a3b": "357623d802932df536948c86a6d07baa17f4c688c8beea7fa1b8151655afdbc7",
     "openrouter:qwen4-max": "742967dbeb7f83756d2a98a6fe94295d9060116be9bfe5b6d8189d31eca69bf6",
     "square1:deepseek-v4-flash-0731": "dfb6ef11067bf194def812936146a7b756fbe535b1edb04ff7df1c83cc90ebb0",
     "square1:deepseek-v41-flash": "21d4e2d2c48c176ee1f035eaef6a792d68f20afb80df70745acf710a24cd792a",
@@ -49829,6 +49944,7 @@
     "vercel:qwen37-plus": "84492c6ac4dcb865a3902eaa0a2eb0ca622859590a3d30dbe3fd796cdc425ea6",
     "vercel:qwen38-flash": "8ba56a4aeec8855d701aad9ecf1d34bfcc06ab893c364e2664a9f1b50b9ca2fe",
     "vercel:qwen38-max": "5ef782f010615f55dd65ab04280cabfe4116822f7a692524bb565aa926cb713a",
+    "vercel:qwen4-35b-a3b": "31d0893431cc17dd9fa2d41b806a8127f5337d10994dca8ba3efbe9eeb47b3f2",
     "vercel:qwen4-max": "1a379b6f9bb4f59eb6a8b37fb650b73fe7f5ff39c1e50a18ee12791e393c641b",
     "vertex-gemini-native:flash": "235b65f0236c77713cf0df35df3582fc0d301f40ed28e8ae6a416a7429da46e6",
     "vertex-gemini-native:gemini-25-flash-lite": "96ac62c58a6e6b693f32cfd7232f5897dd62f429fdbab8ab5885e63e62a3d80e",

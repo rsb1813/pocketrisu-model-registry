@@ -1,0 +1,57 @@
+{
+  "id": "openrouter:qwen4-35b-a3b",
+  "version": 1,
+  "updatedAt": 1796437865730,
+  "displayName": "Qwen4 35B A3B",
+  "displayNameI18n": {
+    "ko": "Qwen4 35B A3B"
+  },
+  "providerBaseId": "openrouter",
+  "description": "Qwen4 35B A3B via OpenRouter (qwen/qwen4-35b-a3b).",
+  "descriptionI18n": {
+    "ko": "Qwen4 35B A3B (OpenRouter, qwen/qwen4-35b-a3b)."
+  },
+  "tags": [
+    "openrouter",
+    "qwen"
+  ],
+  "sortOrder": 561,
+  "modelId": "qwen/qwen4-35b-a3b",
+  "endpoint": {
+    "kind": "static",
+    "url": "https://openrouter.ai/api/v1/chat/completions"
+  },
+  "auth": {
+    "kind": "bearer",
+    "fields": [
+      "apiKey"
+    ]
+  },
+  "defaults": {},
+  "schema": [],
+  "uiSchema": {
+    "groups": [],
+    "fields": []
+  },
+  "capabilities": [
+    "streaming",
+    "reasoning",
+    "vision",
+    "tools",
+    "json"
+  ],
+  "sourceUrls": [
+    "https://openrouter.ai/api/v1/models",
+    "https://openrouter.ai/docs"
+  ],
+  "limits": {
+    "known": true,
+    "contextWindowTokens": 1048576,
+    "sourceUrls": [
+      "https://openrouter.ai/api/v1/models"
+    ],
+    "maxOutputTokens": 65536
+  },
+  "recommendedTokenizer": "tik",
+  "profileStatus": "current"
+}

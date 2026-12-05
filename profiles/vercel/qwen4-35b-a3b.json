@@ -1,0 +1,57 @@
+{
+  "id": "vercel:qwen4-35b-a3b",
+  "version": 1,
+  "updatedAt": 1796437865730,
+  "displayName": "Qwen4 35B A3B",
+  "displayNameI18n": {
+    "ko": "Qwen4 35B A3B"
+  },
+  "providerBaseId": "vercel",
+  "description": "Qwen4 35B A3B via Vercel AI Gateway (alibaba/qwen4-35b-a3b).",
+  "descriptionI18n": {
+    "ko": "Qwen4 35B A3B (Vercel AI Gateway, alibaba/qwen4-35b-a3b)."
+  },
+  "tags": [
+    "vercel",
+    "qwen"
+  ],
+  "sortOrder": 601,
+  "modelId": "alibaba/qwen4-35b-a3b",
+  "endpoint": {
+    "kind": "static",
+    "url": "https://ai-gateway.vercel.sh/v1/chat/completions"
+  },
+  "auth": {
+    "kind": "bearer",
+    "fields": [
+      "apiKey"
+    ]
+  },
+  "defaults": {},
+  "schema": [],
+  "uiSchema": {
+    "groups": [],
+    "fields": []
+  },
+  "capabilities": [
+    "streaming",
+    "reasoning",
+    "vision",
+    "tools",
+    "json"
+  ],
+  "sourceUrls": [
+    "https://ai-gateway.vercel.sh/v1/models",
+    "https://vercel.com/docs/ai-gateway"
+  ],
+  "limits": {
+    "known": true,
+    "contextWindowTokens": 1000000,
+    "sourceUrls": [
+      "https://ai-gateway.vercel.sh/v1/models"
+    ],
+    "maxOutputTokens": 262144
+  },
+  "recommendedTokenizer": "tik",
+  "profileStatus": "current"
+}

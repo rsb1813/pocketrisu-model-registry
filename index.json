@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "hash": "6489bcffc33c789704a559e70012163028f76867f3ddce13d3f9a632d64766e8",
+  "hash": "14ff00144ab602784fc6430c3e0cc00d1311b93342a1a78f03c6f8e11af66e35",
   "baseProviders": [
     {
       "id": "anthropic-compatible",
@@ -1500,6 +1500,11 @@
       "hash": "0671e432c1c554fe46f9d3306400545b0be5b18a49a4341aeb8156c9e7587b57"
     },
     {
+      "id": "openrouter:qwen4-35b-a3b",
+      "url": "profiles/openrouter/qwen4-35b-a3b.json",
+      "hash": "357623d802932df536948c86a6d07baa17f4c688c8beea7fa1b8151655afdbc7"
+    },
+    {
       "id": "openrouter:qwen4-max",
       "url": "profiles/openrouter/qwen4-max.json",
       "hash": "742967dbeb7f83756d2a98a6fe94295d9060116be9bfe5b6d8189d31eca69bf6"
@@ -1868,6 +1873,11 @@
       "id": "vercel:qwen38-max",
       "url": "profiles/vercel/qwen38-max.json",
       "hash": "5ef782f010615f55dd65ab04280cabfe4116822f7a692524bb565aa926cb713a"
+    },
+    {
+      "id": "vercel:qwen4-35b-a3b",
+      "url": "profiles/vercel/qwen4-35b-a3b.json",
+      "hash": "31d0893431cc17dd9fa2d41b806a8127f5337d10994dca8ba3efbe9eeb47b3f2"
     },
     {
       "id": "vercel:qwen4-max",
